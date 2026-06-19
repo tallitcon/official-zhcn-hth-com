@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tallitcon.github.io/official-zhcn-hth-com/sitemap.xml
